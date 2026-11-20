@@ -1,5 +1,10 @@
 # listenbrainz-client
 
+---
+
+**Deprecated** 
+
+Please see: https://github.com/rain0r/listenbrainz-openapi/#code-generation
 
 ---
 
